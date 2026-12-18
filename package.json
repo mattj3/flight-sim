@@ -15,8 +15,8 @@
     "serve": "node tests/serve.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.63.0",
-    "acorn": "8.19.0",
+    "@playwright/test": "1.66.0",
+    "acorn": "8.19.2",
     "three": "0.128.0"
   }
 }
